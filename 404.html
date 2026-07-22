@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page not found — Aarav Mehta</title>
+  <meta name="robots" content="noindex" />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .not-found {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: var(--space-4);
+    }
+    .not-found-code {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(4rem, 14vw, 7rem);
+      letter-spacing: -0.04em;
+      line-height: 1;
+      color: var(--color-text);
+    }
+    .not-found-code span { color: var(--color-accent); }
+    .not-found-title {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-top: var(--space-2);
+    }
+    .not-found-desc {
+      color: var(--color-text-secondary);
+      max-width: 40ch;
+      margin: var(--space-2) 0 var(--space-4);
+    }
+  </style>
+</head>
+<body>
+  <div class="not-found">
+    <p class="not-found-code">4<span>0</span>4</p>
+    <h1 class="not-found-title">This page doesn't exist.</h1>
+    <p class="not-found-desc">
+      The page you're looking for may have been moved or removed.
+      Let's get you back to somewhere useful.
+    </p>
+    <a href="index.html" class="btn btn-primary">Back to Home</a>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
